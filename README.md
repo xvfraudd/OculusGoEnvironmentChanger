@@ -1,4 +1,6 @@
 # OculusGoEnvironmentChanger
+![](https://raw.githubusercontent.com/xvfraudd/OculusGoEnvironmentChanger/refs/heads/main/thumb.png)
+
 A crappy little Python script that lets you create environments and install them onto your Oculus Go headset.
 
 ## Requirements
